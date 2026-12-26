@@ -1,6 +1,6 @@
 Passaword Privacy Policy
 
-Last updated: 18 October 2026
+Last updated: 26 December 2026
 
 Passaword is operated by Eren Ozturk. This policy explains what the app handles and why.
 
